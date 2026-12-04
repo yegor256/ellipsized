@@ -15,15 +15,16 @@ jobs:
       fail-fast: false
       matrix:
         os:
-          - macos-15
-          - macos-15-intel
+          - macos-26
+          - macos-26-intel
           - ubuntu-22.04
           - ubuntu-24.04
           - windows-2022
           - windows-2025
         ruby:
-          - 3.3
-          - 3.4
+          - '3.3'
+          - '3.4'
+          - '4.0'
     name: Rake on ${{ matrix.os }} / Ruby ${{ matrix.ruby }}
     runs-on: ${{ matrix.os }}
     steps:
