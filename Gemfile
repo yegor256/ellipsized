@@ -6,21 +6,21 @@
 source 'https://rubygems.org'
 gemspec
 
-gem 'donce', '~>0.3', require: false
+gem 'donce', '~>0.7', require: false
 gem 'iri', '~>0.11', require: false
-gem 'loog', '~>0.6', require: false
-gem 'minitest', '~>6.0', require: false
-gem 'minitest-reporters', '~>1.7', require: false
+gem 'loog', '~>0.8', require: false
+gem 'minitest', '~>6.1', require: false
+gem 'minitest-reporters', '~>1.8', require: false
 gem 'os', '~>1.1', require: false
-gem 'rake', '~>13.2', require: false
-gem 'random-port', '~>0.7', require: false
-gem 'rdoc', '~>8.0', require: false
-gem 'rubocop', '~>1.64', require: false
+gem 'rake', '~>13.4', require: false
+gem 'random-port', '~>0.8', require: false
+gem 'rdoc', '~>8.1', require: false
+gem 'rubocop', '~>1.93', require: false
 gem 'rubocop-elegant', '~>0.5', require: false
-gem 'rubocop-minitest', '~>0.38', require: false
-gem 'rubocop-performance', '~>1.25', require: false
+gem 'rubocop-minitest', '~>0.41', require: false
+gem 'rubocop-performance', '~>1.27', require: false
 gem 'rubocop-rake', '~>0.7', require: false
-gem 'simplecov', '~>1.0', require: false
+gem 'simplecov', '~>1.3', require: false
 gem 'simplecov-cobertura', '~>4.0', require: false
 gem 'waitutil', '~>0.2', require: false
 gem 'yard', '~>0.9', require: false
