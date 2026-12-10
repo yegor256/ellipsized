@@ -110,7 +110,7 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     waitutil (0.2.1)
-    yard (0.9.46)
+    yard (0.9.47)
 
 PLATFORMS
   aarch64-linux
