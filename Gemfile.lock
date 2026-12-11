@@ -123,25 +123,25 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  donce (~> 0.3)
+  donce (~> 0.7)
   ellipsized!
   iri (~> 0.11)
-  loog (~> 0.6)
-  minitest (~> 6.0)
-  minitest-reporters (~> 1.7)
+  loog (~> 0.8)
+  minitest (~> 6.1)
+  minitest-reporters (~> 1.8)
   os (~> 1.1)
-  rake (~> 13.2)
-  random-port (~> 0.7)
-  rdoc (~> 8.0)
-  rubocop (~> 1.64)
+  rake (~> 13.4)
+  random-port (~> 0.8)
+  rdoc (~> 8.1)
+  rubocop (~> 1.93)
   rubocop-elegant (~> 0.5)
-  rubocop-minitest (~> 0.38)
-  rubocop-performance (~> 1.25)
+  rubocop-minitest (~> 0.41)
+  rubocop-performance (~> 1.27)
   rubocop-rake (~> 0.7)
-  simplecov (~> 1.0)
+  simplecov (~> 1.3)
   simplecov-cobertura (~> 4.0)
   waitutil (~> 0.2)
   yard (~> 0.9)
 
 BUNDLED WITH
-   2.5.16
+   4.1.1
