@@ -19,9 +19,9 @@ GEM
     elapsed (0.3.2)
       loog (~> 0.6)
       tago (~> 0.1)
-    erb (6.0.7)
+    erb (6.1.0)
     iri (0.11.9)
-    json (3.2.0)
+    json (3.3.0)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
@@ -58,7 +58,7 @@ GEM
     rake (13.4.2)
     random-port (0.8.3)
       tago (~> 0.0)
-    rbs (4.2.0)
+    rbs (4.3.0)
       logger
       prism (>= 1.6.0)
       tsort
@@ -68,7 +68,7 @@ GEM
       rbs (>= 4.0.0)
       tsort
     regexp_parser (2.13.4)
-    rexml (3.4.5)
+    rexml (3.4.7)
     rubocop (1.93.0)
       json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
