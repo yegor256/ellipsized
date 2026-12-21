@@ -33,4 +33,7 @@ jobs:
         with:
           ruby-version: ${{ matrix.ruby }}
           bundler-cache: true
+      - name: Pull Ollama image before the test timeout starts
+        if: runner.os == 'Linux'
+        run: docker pull ollama/ollama
       - run: bundle exec rake
