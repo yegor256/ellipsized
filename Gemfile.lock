@@ -100,7 +100,7 @@ GEM
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
     ruby-progressbar (1.13.0)
-    simplecov (1.3.2)
+    simplecov (1.3.3)
     simplecov-cobertura (4.0.0)
       rexml
       simplecov (~> 1.0)
@@ -144,4 +144,4 @@ DEPENDENCIES
   yard (~> 0.9)
 
 BUNDLED WITH
-   4.1.1
+  4.1.1
