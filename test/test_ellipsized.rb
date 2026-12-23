@@ -177,7 +177,8 @@ class TestEllipsized < Minitest::Test
               {
                 model: 'smollm2:135m',
                 prompt: 'Generate a random short sentence in a random language.',
-                stream: false
+                stream: false,
+                options: { num_predict: 64 }
               }.to_json,
               'Content-Type' => 'application/json'
             ).body
